@@ -1,0 +1,14 @@
+⚠ Port 3000 is in use by process 8453, using available port 3001 instead.
+▲ Next.js 16.2.2 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.4.51:3001
+✓ Ready in 456ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          8453
+- Dir:          /Users/sudhishbommaraju/Desktop/Verum
+- Log:          .next/dev/logs/next-development.log
+
+Run kill 8453 to stop it.
+[?25h

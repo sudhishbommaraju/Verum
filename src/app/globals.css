@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--colors-bg);
+  --color-foreground: var(--colors-text-primary);
+  --color-card: var(--colors-cards);
+  --color-panel: var(--colors-panels);
+  --color-accent: var(--colors-accent);
+  --color-accent-hover: var(--colors-accent-hover);
+  --color-border: var(--colors-borders);
+  --color-text-secondary: var(--colors-text-secondary);
+  --color-risk-low: var(--colors-risk-low);
+  --color-risk-medium: var(--colors-risk-medium);
+  --color-risk-high: var(--colors-risk-high);
+  --font-sans: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-lg: 0.5rem;
+  --radius-md: calc(0.5rem - 2px);
+  --color-verum-charcoal: var(--colors-verum-charcoal);
+  --color-verum-steel: var(--colors-verum-steel);
+  --color-verum-cyan: var(--colors-verum-cyan);
+}
+
+:root {
+  --colors-bg: #0B0C0F;
+  --colors-verum-charcoal: #0B0F17;
+  --colors-verum-steel: #1F3A5F;
+  --colors-verum-cyan: #4FD1C5;
+  --colors-cards: #111318;
+  --colors-panels: #161A20;
+  --colors-accent: #2F6BFF;
+  --colors-accent-hover: #4C82FF;
+  --colors-borders: #1F232B;
+  --colors-text-primary: #E6E8EB;
+  --colors-text-secondary: #A1A7B3;
+  --colors-risk-low: #6B7280;
+  --colors-risk-medium: #F59E0B;
+  --colors-risk-high: #EF4444;
+  --colors-status-approved: #22C55E;
+  --colors-status-denied: #EF4444;
+  --colors-status-flagged: #F59E0B;
+  --colors-status-pending: #6B7280;
+}
+
+body {
+  background: var(--colors-bg);
+  color: var(--colors-text-primary);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes scrollUp {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(50%);
+  }
+}
